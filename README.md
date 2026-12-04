@@ -27,8 +27,9 @@ SQL 개발자(SQLD) · 데이터분석 준전문가(ADsP) · Google Analytics Ce
 
 ## 기술
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-243B53?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0E7490?style=flat-square&logo=tailwindcss&logoColor=white)
-![TanStack Query](https://img.shields.io/badge/TanStack_Query-A23F49?style=flat-square&logo=reactquery&logoColor=white)
-![Axios](https://img.shields.io/badge/Axios-5A45A1?style=flat-square&logo=axios&logoColor=white)
+| 구분 | 기술 |
+| --- | --- |
+| 언어 | Python · TypeScript |
+| 프론트엔드 | React · TanStack Query · Axios · Tailwind CSS · MSW |
+| IoT | Raspberry Pi |
+| 협업 도구 | Git |
