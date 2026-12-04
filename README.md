@@ -7,7 +7,7 @@
 
 - **경기도경제과학진흥원 R&D지원팀** · 현장실습 (2026.09–현재)  
 - **단국대학교 UMC 9기** · Web 파트  
-  [Verbly](https://github.com/Verbly-Official/FE) 메시지함과 학습 라이브러리 개발
+  
 
 ## 학력
 
